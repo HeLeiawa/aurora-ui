@@ -1,0 +1,19 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# 编辑器
+.idea/
+.vscode/
+*.code-workspace
+
+# 临时文件
+*.tmp
+*.log
+_check.js
+
+# 本项目专属
+.workbuddy/
